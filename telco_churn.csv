@@ -1,0 +1,1001 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,InternetService,Churn
+CUST0,52,105.57,3271.81,One year,Fiber optic,No
+CUST1,15,103.02,6420.56,Month-to-month,No,No
+CUST2,61,59.72,1711.88,One year,Fiber optic,No
+CUST3,21,86.81,4485.17,Two year,No,No
+CUST4,24,40.5,5891.26,One year,DSL,No
+CUST5,3,49.31,4966.29,Month-to-month,DSL,No
+CUST6,22,109.63,1585.4,Month-to-month,No,No
+CUST7,53,21.3,2907.54,Two year,No,No
+CUST8,2,28.55,6291.96,Month-to-month,No,No
+CUST9,30,40.79,4478.39,Two year,Fiber optic,No
+CUST10,38,22.65,141.31,Month-to-month,DSL,No
+CUST11,2,38.14,6111.83,Month-to-month,No,No
+CUST12,64,78.3,378.96,Two year,Fiber optic,No
+CUST13,60,62.14,5991.3,One year,DSL,No
+CUST14,21,109.27,1699.6,Month-to-month,Fiber optic,No
+CUST15,33,101.74,7668.78,One year,DSL,No
+CUST16,58,54.18,3006.73,Month-to-month,Fiber optic,No
+CUST17,22,45.94,2682.76,Month-to-month,DSL,No
+CUST18,49,57.97,1276.22,Month-to-month,DSL,No
+CUST19,59,79.03,2514.27,Month-to-month,Fiber optic,Yes
+CUST20,42,46.81,7025.54,One year,No,Yes
+CUST21,60,82.41,7971.04,One year,DSL,Yes
+CUST22,15,60.94,3009.65,Month-to-month,No,No
+CUST23,62,75.2,3644.02,Month-to-month,Fiber optic,Yes
+CUST24,62,63.61,5804.36,One year,No,Yes
+CUST25,47,49.45,7100.95,Two year,No,No
+CUST26,62,114.85,4785.05,Two year,No,No
+CUST27,51,96.36,3193.05,One year,No,No
+CUST28,55,34.01,3359.71,Month-to-month,No,No
+CUST29,64,106.85,5595.38,Month-to-month,DSL,Yes
+CUST30,3,68.74,125.42,Two year,DSL,No
+CUST31,51,109.46,4994.76,Two year,DSL,No
+CUST32,7,99.99,2908.39,One year,Fiber optic,No
+CUST33,21,62.52,6374.16,Two year,No,No
+CUST34,39,22.25,834.63,One year,DSL,No
+CUST35,18,46.87,4746.8,Two year,Fiber optic,No
+CUST36,4,74.16,3899.69,Two year,DSL,No
+CUST37,60,83.35,5174.37,Two year,DSL,Yes
+CUST38,14,45.79,612.34,Month-to-month,No,Yes
+CUST39,9,33.94,4681.87,Month-to-month,Fiber optic,Yes
+CUST40,53,103.49,4535.73,Month-to-month,No,Yes
+CUST41,2,118.44,4529.21,Two year,No,No
+CUST42,60,72.57,4867.55,One year,DSL,Yes
+CUST43,71,37.17,5444.1,One year,No,No
+CUST44,44,47.23,6459.41,One year,Fiber optic,Yes
+CUST45,8,21.84,2231.58,One year,No,Yes
+CUST46,47,111.43,6617.89,Month-to-month,No,No
+CUST47,35,31.78,4036.22,Month-to-month,No,Yes
+CUST48,36,77.65,708.76,Two year,DSL,No
+CUST49,50,47.41,562.55,Two year,Fiber optic,No
+CUST50,4,75.42,2740.48,One year,DSL,Yes
+CUST51,2,85.14,6300.69,Month-to-month,DSL,Yes
+CUST52,6,102.97,5690.68,One year,DSL,No
+CUST53,54,40.64,6330.06,Two year,DSL,Yes
+CUST54,4,21.1,4186.43,Two year,DSL,Yes
+CUST55,54,33.69,3577.57,One year,Fiber optic,Yes
+CUST56,63,110.0,1264.87,Two year,No,Yes
+CUST57,18,107.39,2692.72,One year,DSL,No
+CUST58,44,79.74,3528.75,Month-to-month,DSL,No
+CUST59,34,80.05,799.94,One year,Fiber optic,No
+CUST60,62,86.5,1842.83,Month-to-month,Fiber optic,Yes
+CUST61,14,37.54,4825.98,Month-to-month,No,Yes
+CUST62,48,111.44,5911.74,Two year,Fiber optic,No
+CUST63,15,61.88,7986.95,Two year,No,No
+CUST64,62,58.31,7471.6,Two year,DSL,No
+CUST65,40,71.89,5176.27,One year,DSL,No
+CUST66,53,24.7,3427.86,One year,No,No
+CUST67,24,36.63,5125.8,Two year,Fiber optic,No
+CUST68,26,93.8,6306.65,One year,No,No
+CUST69,60,28.28,1034.86,Two year,Fiber optic,No
+CUST70,41,80.32,3338.25,One year,DSL,No
+CUST71,29,44.53,6734.44,Month-to-month,Fiber optic,Yes
+CUST72,15,58.93,3132.28,Month-to-month,No,No
+CUST73,45,48.87,4617.79,Two year,No,No
+CUST74,65,55.57,4743.38,One year,DSL,No
+CUST75,71,91.9,1557.36,One year,Fiber optic,No
+CUST76,9,49.71,2961.66,Month-to-month,Fiber optic,No
+CUST77,1,76.64,2742.64,Month-to-month,Fiber optic,Yes
+CUST78,8,67.61,306.95,Two year,DSL,No
+CUST79,63,86.37,291.11,Month-to-month,Fiber optic,No
+CUST80,11,113.68,6670.41,Two year,No,No
+CUST81,8,93.26,2257.26,Month-to-month,Fiber optic,No
+CUST82,35,41.49,4192.82,Month-to-month,DSL,No
+CUST83,35,23.12,2459.93,One year,Fiber optic,No
+CUST84,33,46.23,7531.37,Month-to-month,Fiber optic,No
+CUST85,5,79.51,2148.44,Month-to-month,No,No
+CUST86,41,25.14,3494.29,Two year,Fiber optic,No
+CUST87,28,69.64,6994.57,Month-to-month,No,No
+CUST88,7,79.68,6751.28,Two year,No,Yes
+CUST89,12,53.42,1570.2,Month-to-month,DSL,No
+CUST90,34,97.09,6440.88,Month-to-month,No,Yes
+CUST91,33,30.66,3719.68,Two year,No,No
+CUST92,48,27.51,3915.45,One year,DSL,No
+CUST93,23,92.82,1154.49,Two year,No,No
+CUST94,62,69.55,736.75,Two year,DSL,No
+CUST95,37,88.84,5850.72,Two year,Fiber optic,Yes
+CUST96,44,63.48,4022.04,One year,DSL,Yes
+CUST97,35,44.64,3551.12,Month-to-month,No,No
+CUST98,65,101.91,5863.12,Two year,DSL,No
+CUST99,47,99.94,6147.55,Two year,No,No
+CUST100,3,89.47,1355.37,One year,Fiber optic,Yes
+CUST101,1,47.21,4920.78,Two year,DSL,Yes
+CUST102,5,79.02,1169.3,Month-to-month,Fiber optic,Yes
+CUST103,14,56.1,6035.86,One year,No,Yes
+CUST104,27,29.16,5289.95,Month-to-month,No,No
+CUST105,9,111.73,7657.26,Month-to-month,Fiber optic,No
+CUST106,15,33.68,644.77,One year,DSL,No
+CUST107,42,115.02,550.73,Two year,DSL,No
+CUST108,51,64.6,2329.28,Month-to-month,No,Yes
+CUST109,63,38.51,2167.47,Month-to-month,Fiber optic,No
+CUST110,52,74.19,2051.13,Month-to-month,Fiber optic,Yes
+CUST111,4,107.29,7259.41,Month-to-month,DSL,Yes
+CUST112,23,93.22,2071.41,One year,DSL,No
+CUST113,15,100.66,2248.4,One year,DSL,Yes
+CUST114,43,85.88,6099.25,Month-to-month,Fiber optic,Yes
+CUST115,29,89.23,3652.94,Two year,DSL,No
+CUST116,36,104.92,6236.01,Month-to-month,DSL,No
+CUST117,13,44.97,616.39,Two year,No,No
+CUST118,32,68.94,3951.81,Month-to-month,DSL,Yes
+CUST119,71,42.12,365.55,Two year,DSL,Yes
+CUST120,59,118.77,594.96,Month-to-month,Fiber optic,No
+CUST121,28,114.41,7260.86,Two year,Fiber optic,Yes
+CUST122,66,23.94,1200.04,Month-to-month,No,No
+CUST123,42,90.56,4306.12,Month-to-month,DSL,Yes
+CUST124,45,112.52,3347.66,Two year,No,No
+CUST125,62,38.06,2844.01,One year,Fiber optic,Yes
+CUST126,57,76.79,7208.68,Two year,No,No
+CUST127,6,111.55,272.4,One year,Fiber optic,No
+CUST128,28,23.39,5343.94,Month-to-month,No,No
+CUST129,28,89.74,7710.82,Two year,No,Yes
+CUST130,44,49.73,4525.33,Two year,DSL,No
+CUST131,30,112.44,7500.9,Two year,No,No
+CUST132,62,117.11,512.84,One year,DSL,No
+CUST133,62,114.43,3408.47,One year,DSL,No
+CUST134,1,67.42,2155.25,Month-to-month,DSL,Yes
+CUST135,27,106.2,5873.49,One year,DSL,Yes
+CUST136,62,104.45,7852.25,One year,No,No
+CUST137,3,51.91,2126.59,Month-to-month,Fiber optic,Yes
+CUST138,70,102.89,5267.98,Two year,Fiber optic,No
+CUST139,27,23.7,1664.97,Two year,Fiber optic,No
+CUST140,9,79.63,4566.11,Month-to-month,No,No
+CUST141,62,43.0,3765.07,Two year,DSL,No
+CUST142,37,32.06,7778.84,One year,Fiber optic,No
+CUST143,51,27.7,4907.37,Month-to-month,No,Yes
+CUST144,44,89.63,2861.1,Month-to-month,DSL,Yes
+CUST145,24,53.99,1001.36,Month-to-month,Fiber optic,No
+CUST146,59,92.48,1294.85,Two year,DSL,Yes
+CUST147,32,26.54,1880.0,Month-to-month,Fiber optic,Yes
+CUST148,52,51.53,2082.64,Month-to-month,Fiber optic,No
+CUST149,62,73.95,6819.87,Month-to-month,Fiber optic,No
+CUST150,58,99.07,4533.66,Two year,DSL,No
+CUST151,52,51.88,4234.79,One year,No,Yes
+CUST152,12,82.59,1006.67,Month-to-month,DSL,Yes
+CUST153,39,108.6,6895.1,One year,Fiber optic,Yes
+CUST154,2,81.59,5810.23,Two year,DSL,No
+CUST155,3,43.3,634.58,Two year,No,No
+CUST156,56,22.44,5691.9,Two year,DSL,No
+CUST157,59,107.01,4393.95,Two year,No,No
+CUST158,2,22.13,745.63,One year,No,No
+CUST159,2,107.47,3720.58,Month-to-month,DSL,No
+CUST160,54,72.89,3929.1,Two year,Fiber optic,No
+CUST161,1,113.91,1409.62,Two year,No,No
+CUST162,19,99.88,7571.02,One year,DSL,No
+CUST163,2,119.79,6814.81,One year,No,No
+CUST164,53,55.07,5385.28,Two year,Fiber optic,No
+CUST165,44,96.72,3752.13,Month-to-month,DSL,No
+CUST166,32,60.19,3352.95,Month-to-month,DSL,No
+CUST167,70,67.99,5242.69,Two year,DSL,No
+CUST168,32,82.75,4408.91,One year,Fiber optic,No
+CUST169,68,107.37,591.96,Two year,No,Yes
+CUST170,55,118.41,4148.77,Two year,DSL,Yes
+CUST171,56,96.83,6470.59,One year,No,No
+CUST172,17,61.78,3728.0,Two year,No,No
+CUST173,38,62.14,510.46,Two year,Fiber optic,Yes
+CUST174,24,93.76,6311.6,Two year,DSL,No
+CUST175,69,43.88,1690.77,One year,No,Yes
+CUST176,70,31.05,2143.1,Month-to-month,DSL,Yes
+CUST177,11,55.46,1401.18,Month-to-month,DSL,No
+CUST178,16,48.72,2708.7,One year,Fiber optic,Yes
+CUST179,59,49.63,6078.34,Month-to-month,DSL,Yes
+CUST180,70,43.36,4203.15,Two year,DSL,No
+CUST181,3,24.21,1718.56,Month-to-month,No,No
+CUST182,20,21.79,7034.86,Two year,Fiber optic,No
+CUST183,59,118.77,7048.7,Month-to-month,DSL,No
+CUST184,36,62.78,6977.57,One year,No,No
+CUST185,19,58.43,1986.49,Month-to-month,Fiber optic,Yes
+CUST186,67,87.96,3664.79,Month-to-month,Fiber optic,No
+CUST187,19,41.83,7881.42,Month-to-month,No,Yes
+CUST188,20,115.0,6198.9,One year,No,No
+CUST189,71,98.63,314.62,Month-to-month,No,No
+CUST190,52,28.94,615.12,One year,No,No
+CUST191,33,61.76,3765.06,Two year,No,Yes
+CUST192,40,107.91,7282.84,Month-to-month,DSL,No
+CUST193,39,114.47,4355.74,One year,DSL,Yes
+CUST194,1,66.74,4032.72,One year,Fiber optic,Yes
+CUST195,11,81.34,933.24,Month-to-month,DSL,No
+CUST196,57,36.7,5288.56,Two year,DSL,Yes
+CUST197,50,119.12,6594.61,One year,DSL,No
+CUST198,23,43.17,3105.32,Month-to-month,No,Yes
+CUST199,31,114.27,6227.33,Two year,Fiber optic,No
+CUST200,42,84.96,7719.37,One year,Fiber optic,No
+CUST201,7,80.77,1709.76,One year,Fiber optic,No
+CUST202,16,71.27,4234.3,Two year,Fiber optic,No
+CUST203,60,43.07,2368.39,Two year,DSL,No
+CUST204,2,37.65,6363.55,Month-to-month,DSL,No
+CUST205,1,42.05,4662.99,Month-to-month,No,No
+CUST206,48,38.64,5113.2,One year,Fiber optic,No
+CUST207,12,97.96,6403.52,Two year,DSL,No
+CUST208,69,55.01,3228.17,Two year,DSL,No
+CUST209,37,25.78,7329.21,Two year,No,No
+CUST210,32,116.91,4310.93,One year,No,No
+CUST211,9,108.38,1347.84,Two year,No,No
+CUST212,19,112.78,5597.6,Two year,DSL,No
+CUST213,48,119.49,6366.76,One year,DSL,Yes
+CUST214,3,37.39,2602.42,Month-to-month,No,Yes
+CUST215,20,59.62,6871.72,Month-to-month,Fiber optic,No
+CUST216,24,95.82,7258.53,One year,No,Yes
+CUST217,54,89.6,2287.55,Two year,No,No
+CUST218,33,35.39,7869.82,One year,No,No
+CUST219,24,101.58,1211.62,Month-to-month,No,No
+CUST220,36,42.44,1695.92,Month-to-month,DSL,Yes
+CUST221,38,42.38,1555.38,One year,Fiber optic,Yes
+CUST222,25,73.7,7162.52,One year,No,No
+CUST223,18,79.29,5268.91,Month-to-month,Fiber optic,No
+CUST224,66,78.01,1301.62,One year,Fiber optic,No
+CUST225,54,29.15,3578.56,Month-to-month,Fiber optic,No
+CUST226,35,107.75,4960.85,One year,No,No
+CUST227,61,46.56,759.37,One year,DSL,No
+CUST228,41,32.95,7071.09,One year,No,No
+CUST229,33,108.87,6448.47,Month-to-month,Fiber optic,Yes
+CUST230,68,115.57,4091.13,One year,Fiber optic,No
+CUST231,33,106.21,7740.3,Month-to-month,DSL,No
+CUST232,14,100.95,3400.31,Month-to-month,No,No
+CUST233,21,85.52,7874.47,One year,Fiber optic,Yes
+CUST234,48,75.09,5376.57,One year,DSL,No
+CUST235,20,28.7,5113.9,Month-to-month,Fiber optic,No
+CUST236,8,60.85,1411.04,Month-to-month,DSL,No
+CUST237,7,57.27,7067.23,Two year,DSL,Yes
+CUST238,67,45.98,3477.17,Month-to-month,No,No
+CUST239,17,92.34,1381.64,Two year,Fiber optic,No
+CUST240,33,69.59,199.6,Two year,No,No
+CUST241,48,28.1,4522.07,Two year,Fiber optic,No
+CUST242,59,42.02,4266.46,One year,No,No
+CUST243,22,88.33,5782.89,One year,Fiber optic,No
+CUST244,30,27.61,7133.04,Month-to-month,No,No
+CUST245,38,105.12,727.31,Two year,DSL,No
+CUST246,51,69.51,5878.82,One year,Fiber optic,Yes
+CUST247,54,68.06,1580.55,One year,Fiber optic,No
+CUST248,8,79.24,6879.6,One year,DSL,Yes
+CUST249,27,102.47,6570.6,One year,No,No
+CUST250,27,54.78,4372.27,One year,Fiber optic,Yes
+CUST251,21,87.8,5710.92,Two year,Fiber optic,Yes
+CUST252,30,76.57,2583.37,Two year,No,No
+CUST253,28,46.7,3822.23,Two year,DSL,Yes
+CUST254,64,107.86,6590.93,Two year,No,No
+CUST255,69,99.74,3728.2,Month-to-month,No,Yes
+CUST256,61,85.85,2926.61,Two year,No,No
+CUST257,48,105.06,4004.28,One year,Fiber optic,No
+CUST258,19,106.73,6643.17,Two year,DSL,No
+CUST259,4,90.84,2748.14,Month-to-month,DSL,No
+CUST260,35,103.7,1472.72,One year,No,Yes
+CUST261,64,89.75,5724.91,Two year,Fiber optic,No
+CUST262,49,88.01,6625.23,Two year,No,Yes
+CUST263,17,81.86,895.04,Two year,Fiber optic,No
+CUST264,44,95.27,1995.01,One year,Fiber optic,No
+CUST265,30,35.86,1221.58,One year,Fiber optic,No
+CUST266,46,108.09,2848.74,Month-to-month,Fiber optic,Yes
+CUST267,6,107.18,3657.77,One year,DSL,No
+CUST268,37,22.92,6015.73,One year,Fiber optic,Yes
+CUST269,24,102.58,5244.07,Two year,Fiber optic,No
+CUST270,46,32.89,5005.34,One year,No,No
+CUST271,53,53.51,2883.76,Two year,No,No
+CUST272,60,94.35,6747.44,Two year,DSL,Yes
+CUST273,63,36.08,3823.17,One year,No,Yes
+CUST274,32,101.8,7834.93,Month-to-month,Fiber optic,No
+CUST275,33,103.21,5109.72,Month-to-month,No,Yes
+CUST276,67,70.75,1097.49,One year,DSL,Yes
+CUST277,18,20.64,5441.8,Month-to-month,No,No
+CUST278,25,48.7,2668.32,Two year,No,Yes
+CUST279,54,81.69,5521.98,Two year,DSL,Yes
+CUST280,58,118.12,650.17,One year,DSL,No
+CUST281,67,83.18,1481.56,Month-to-month,Fiber optic,No
+CUST282,46,45.98,6860.32,Month-to-month,No,Yes
+CUST283,24,83.4,1894.72,Two year,Fiber optic,Yes
+CUST284,32,74.0,6712.62,One year,No,No
+CUST285,47,97.98,2306.28,Month-to-month,No,Yes
+CUST286,23,30.7,5178.77,One year,Fiber optic,No
+CUST287,66,96.1,5583.79,Month-to-month,No,Yes
+CUST288,27,74.13,4149.97,Two year,No,No
+CUST289,2,116.3,2511.95,Two year,No,No
+CUST290,17,54.19,1779.89,One year,DSL,No
+CUST291,33,83.26,362.2,Two year,Fiber optic,No
+CUST292,9,113.2,2501.18,Month-to-month,DSL,No
+CUST293,43,30.25,5259.99,Two year,Fiber optic,Yes
+CUST294,48,113.72,7512.61,One year,Fiber optic,Yes
+CUST295,39,88.79,6982.52,One year,No,No
+CUST296,42,26.78,6151.91,One year,Fiber optic,Yes
+CUST297,26,50.1,6328.73,Month-to-month,DSL,Yes
+CUST298,50,90.82,5353.38,Month-to-month,DSL,No
+CUST299,25,26.74,2156.27,Month-to-month,DSL,No
+CUST300,24,78.22,7266.84,Month-to-month,Fiber optic,No
+CUST301,13,54.59,5398.79,Month-to-month,DSL,No
+CUST302,60,82.09,4527.48,Two year,Fiber optic,No
+CUST303,7,24.57,976.82,Month-to-month,DSL,Yes
+CUST304,57,107.15,3631.74,Month-to-month,DSL,No
+CUST305,36,117.35,3736.83,Two year,Fiber optic,Yes
+CUST306,45,116.89,6930.05,Month-to-month,DSL,No
+CUST307,20,94.97,4418.52,One year,No,No
+CUST308,65,33.01,3105.16,Month-to-month,Fiber optic,No
+CUST309,8,95.83,7816.72,Month-to-month,Fiber optic,No
+CUST310,16,22.46,974.69,One year,Fiber optic,Yes
+CUST311,14,22.21,3438.13,One year,No,No
+CUST312,15,52.36,431.99,One year,Fiber optic,No
+CUST313,66,68.86,5945.24,One year,DSL,No
+CUST314,32,97.04,7352.8,Month-to-month,DSL,No
+CUST315,63,88.33,2312.29,One year,DSL,No
+CUST316,51,64.59,6880.9,One year,Fiber optic,Yes
+CUST317,25,47.36,2408.52,Two year,DSL,Yes
+CUST318,58,119.71,7295.08,One year,Fiber optic,No
+CUST319,63,62.62,6056.3,One year,DSL,No
+CUST320,62,65.14,6458.76,Two year,No,No
+CUST321,22,36.36,242.25,Two year,No,No
+CUST322,58,99.48,7706.2,Month-to-month,No,No
+CUST323,58,89.37,5840.7,Two year,No,No
+CUST324,49,42.08,2507.53,Month-to-month,Fiber optic,No
+CUST325,52,28.24,6652.22,Two year,DSL,Yes
+CUST326,42,88.05,2324.02,Two year,No,No
+CUST327,70,85.45,6994.76,Month-to-month,Fiber optic,Yes
+CUST328,15,47.33,989.39,Two year,No,Yes
+CUST329,54,115.09,5659.12,Month-to-month,No,No
+CUST330,60,35.11,4371.52,Two year,Fiber optic,No
+CUST331,8,63.23,862.62,One year,Fiber optic,Yes
+CUST332,53,114.36,2010.96,Two year,DSL,Yes
+CUST333,60,61.97,197.99,Month-to-month,DSL,Yes
+CUST334,5,83.85,3803.27,Two year,No,No
+CUST335,68,59.76,2480.0,Month-to-month,No,Yes
+CUST336,6,47.42,4827.02,Month-to-month,DSL,Yes
+CUST337,47,118.4,2448.18,One year,DSL,No
+CUST338,55,60.93,2469.36,One year,Fiber optic,No
+CUST339,40,109.41,5971.23,Month-to-month,DSL,No
+CUST340,52,43.0,480.33,Two year,DSL,Yes
+CUST341,16,41.31,7232.87,Month-to-month,No,No
+CUST342,13,23.11,6832.88,Month-to-month,DSL,No
+CUST343,30,85.17,5375.66,Two year,No,No
+CUST344,19,56.85,4786.45,Two year,DSL,No
+CUST345,17,106.44,7149.19,Two year,Fiber optic,No
+CUST346,63,67.32,1564.11,Two year,DSL,Yes
+CUST347,19,116.82,723.86,Month-to-month,DSL,No
+CUST348,58,38.55,1992.13,Month-to-month,DSL,No
+CUST349,55,106.86,6377.17,One year,No,No
+CUST350,62,97.66,373.9,Month-to-month,Fiber optic,Yes
+CUST351,23,97.09,4704.17,Two year,DSL,Yes
+CUST352,9,104.48,7963.96,One year,No,No
+CUST353,12,96.1,6860.0,Two year,Fiber optic,Yes
+CUST354,1,82.62,4219.42,Month-to-month,No,Yes
+CUST355,58,33.12,602.76,One year,No,No
+CUST356,1,23.25,6667.85,Two year,Fiber optic,No
+CUST357,34,112.08,4831.93,One year,DSL,No
+CUST358,48,81.67,1007.97,One year,No,No
+CUST359,1,99.65,841.47,Month-to-month,No,No
+CUST360,16,68.15,7286.05,Two year,DSL,Yes
+CUST361,61,31.73,5386.68,One year,DSL,Yes
+CUST362,64,32.52,6651.37,One year,Fiber optic,No
+CUST363,63,88.56,7043.93,Two year,Fiber optic,No
+CUST364,69,63.03,4617.0,One year,Fiber optic,No
+CUST365,22,40.05,4187.83,One year,DSL,Yes
+CUST366,67,69.16,3500.38,One year,No,No
+CUST367,26,26.42,2603.88,Two year,No,No
+CUST368,16,78.2,3533.31,Two year,Fiber optic,No
+CUST369,51,46.9,6213.65,Two year,DSL,No
+CUST370,57,99.76,4855.2,Two year,No,No
+CUST371,29,51.04,7150.93,Month-to-month,Fiber optic,No
+CUST372,69,65.52,3602.7,One year,No,No
+CUST373,47,21.16,4896.01,Two year,No,Yes
+CUST374,62,27.24,5087.33,One year,DSL,No
+CUST375,69,59.25,4774.41,One year,DSL,No
+CUST376,16,67.99,5650.81,Month-to-month,No,Yes
+CUST377,48,80.0,1975.72,Two year,Fiber optic,No
+CUST378,39,49.17,4147.67,Two year,DSL,No
+CUST379,33,89.5,923.38,One year,No,Yes
+CUST380,23,106.01,3137.64,Two year,DSL,No
+CUST381,10,97.99,3952.57,One year,DSL,Yes
+CUST382,69,23.96,5252.57,One year,DSL,No
+CUST383,34,68.05,7609.2,Month-to-month,No,No
+CUST384,52,30.49,4845.14,Month-to-month,Fiber optic,No
+CUST385,10,44.2,5974.39,Month-to-month,Fiber optic,No
+CUST386,19,118.67,4099.5,One year,Fiber optic,No
+CUST387,58,34.25,5109.42,Two year,DSL,No
+CUST388,1,69.89,660.36,Month-to-month,No,Yes
+CUST389,69,81.82,2109.69,Two year,DSL,No
+CUST390,4,90.25,2958.64,Month-to-month,Fiber optic,Yes
+CUST391,16,75.96,3832.7,Month-to-month,Fiber optic,No
+CUST392,24,20.98,460.63,One year,No,No
+CUST393,2,52.65,1206.19,Month-to-month,DSL,Yes
+CUST394,32,71.77,2286.83,Month-to-month,Fiber optic,No
+CUST395,24,28.79,7775.11,One year,No,Yes
+CUST396,12,55.06,2717.64,Two year,DSL,Yes
+CUST397,50,23.32,3908.12,Month-to-month,DSL,No
+CUST398,35,27.86,1649.17,One year,Fiber optic,Yes
+CUST399,33,59.69,4925.16,Month-to-month,Fiber optic,Yes
+CUST400,33,33.27,2317.4,One year,DSL,Yes
+CUST401,61,76.75,1735.24,Two year,DSL,No
+CUST402,51,88.95,4180.92,Two year,Fiber optic,Yes
+CUST403,43,100.06,143.5,One year,DSL,No
+CUST404,12,40.02,160.55,One year,Fiber optic,Yes
+CUST405,67,36.75,1830.64,One year,DSL,No
+CUST406,65,30.46,390.1,Two year,Fiber optic,No
+CUST407,33,83.64,953.4,Month-to-month,No,Yes
+CUST408,40,90.65,2777.0,Two year,Fiber optic,No
+CUST409,43,23.16,6440.43,One year,Fiber optic,No
+CUST410,44,113.62,4619.18,One year,No,No
+CUST411,29,25.2,4150.08,Two year,DSL,No
+CUST412,13,74.13,2418.56,One year,No,Yes
+CUST413,12,90.91,7460.85,Two year,Fiber optic,No
+CUST414,46,107.1,3236.42,One year,DSL,No
+CUST415,2,91.41,788.03,Month-to-month,No,No
+CUST416,35,100.17,4974.83,Month-to-month,DSL,No
+CUST417,8,53.95,999.32,One year,DSL,No
+CUST418,26,101.48,2827.26,Two year,No,No
+CUST419,34,28.01,4108.55,Month-to-month,DSL,Yes
+CUST420,7,109.48,7006.36,Two year,No,Yes
+CUST421,68,74.76,3999.02,One year,Fiber optic,Yes
+CUST422,58,101.73,5647.84,Two year,DSL,No
+CUST423,29,65.23,7943.25,Month-to-month,Fiber optic,No
+CUST424,36,84.36,1138.76,Two year,Fiber optic,No
+CUST425,21,72.64,2270.38,Two year,DSL,No
+CUST426,36,93.16,3217.15,One year,No,No
+CUST427,10,28.16,3432.44,One year,DSL,No
+CUST428,24,26.04,3347.07,One year,Fiber optic,No
+CUST429,64,44.71,7270.13,Month-to-month,Fiber optic,No
+CUST430,49,35.95,5740.86,Month-to-month,No,No
+CUST431,36,107.18,4902.45,One year,DSL,No
+CUST432,24,41.92,2544.04,One year,Fiber optic,No
+CUST433,23,117.59,6607.94,Month-to-month,Fiber optic,No
+CUST434,62,53.69,7644.98,Month-to-month,Fiber optic,No
+CUST435,37,38.21,6587.47,Month-to-month,No,No
+CUST436,12,98.97,112.36,Month-to-month,Fiber optic,No
+CUST437,55,85.87,5127.57,One year,Fiber optic,Yes
+CUST438,13,69.82,503.97,Month-to-month,DSL,No
+CUST439,23,75.54,2135.1,One year,DSL,Yes
+CUST440,30,91.92,570.25,Two year,Fiber optic,No
+CUST441,17,42.85,4869.98,Two year,Fiber optic,No
+CUST442,62,119.63,5524.06,Month-to-month,DSL,No
+CUST443,13,117.48,1004.45,Two year,No,Yes
+CUST444,59,85.03,3132.33,Two year,No,No
+CUST445,19,39.95,3704.27,Two year,No,No
+CUST446,49,88.02,3015.52,Month-to-month,No,Yes
+CUST447,12,27.22,1056.1,Month-to-month,No,No
+CUST448,61,23.07,3409.69,Two year,No,No
+CUST449,19,45.77,6034.31,One year,No,No
+CUST450,9,66.26,660.96,Two year,No,Yes
+CUST451,71,106.83,733.42,Month-to-month,DSL,No
+CUST452,28,92.72,2902.69,Month-to-month,No,No
+CUST453,52,94.27,7539.63,Month-to-month,No,No
+CUST454,16,62.55,5381.72,Two year,No,No
+CUST455,69,54.59,5461.49,One year,Fiber optic,Yes
+CUST456,12,57.1,2959.17,Month-to-month,DSL,Yes
+CUST457,25,118.76,4789.92,Month-to-month,DSL,Yes
+CUST458,52,24.01,180.04,Two year,DSL,No
+CUST459,53,106.7,5125.16,One year,No,Yes
+CUST460,23,77.87,7314.97,Two year,No,Yes
+CUST461,16,63.86,4939.33,Month-to-month,Fiber optic,No
+CUST462,57,92.53,7002.22,One year,DSL,Yes
+CUST463,39,68.67,5819.39,One year,No,Yes
+CUST464,53,107.34,1052.41,Month-to-month,DSL,No
+CUST465,42,110.07,7229.38,One year,Fiber optic,Yes
+CUST466,58,62.17,624.91,One year,Fiber optic,No
+CUST467,39,47.68,4318.34,Two year,Fiber optic,No
+CUST468,14,79.24,1222.88,Month-to-month,DSL,No
+CUST469,5,111.24,192.48,Month-to-month,No,No
+CUST470,35,41.07,3434.07,Month-to-month,No,No
+CUST471,18,82.3,2430.82,Month-to-month,Fiber optic,No
+CUST472,9,83.16,3939.4,Month-to-month,No,No
+CUST473,58,93.31,4659.88,One year,Fiber optic,No
+CUST474,17,33.16,445.54,Two year,DSL,No
+CUST475,7,91.58,1071.73,Month-to-month,Fiber optic,No
+CUST476,46,110.9,4513.27,Two year,DSL,No
+CUST477,13,37.97,2811.02,Two year,Fiber optic,Yes
+CUST478,40,43.75,5860.47,One year,No,Yes
+CUST479,42,117.14,5253.1,Month-to-month,No,Yes
+CUST480,9,38.1,6780.27,One year,Fiber optic,No
+CUST481,50,105.44,5570.69,Month-to-month,No,No
+CUST482,27,69.23,3496.46,One year,No,No
+CUST483,66,44.72,5416.44,Two year,No,No
+CUST484,5,107.07,2275.51,Month-to-month,DSL,No
+CUST485,29,64.53,2519.88,Two year,No,Yes
+CUST486,37,71.48,6332.98,Two year,DSL,Yes
+CUST487,38,55.92,3626.71,One year,Fiber optic,No
+CUST488,8,79.3,6407.2,Month-to-month,No,No
+CUST489,65,36.35,6597.14,Two year,No,No
+CUST490,17,59.11,6874.74,One year,No,No
+CUST491,71,116.94,7341.42,Month-to-month,Fiber optic,Yes
+CUST492,45,45.81,3504.78,Month-to-month,DSL,No
+CUST493,4,85.67,2619.05,Two year,DSL,No
+CUST494,36,52.52,4699.37,Month-to-month,No,Yes
+CUST495,70,97.35,3032.26,Two year,Fiber optic,No
+CUST496,31,33.09,4848.49,Month-to-month,Fiber optic,No
+CUST497,19,116.98,5674.13,One year,Fiber optic,No
+CUST498,61,65.38,5538.4,Two year,Fiber optic,No
+CUST499,54,43.61,3058.97,Two year,Fiber optic,No
+CUST500,39,27.35,1418.2,Month-to-month,DSL,Yes
+CUST501,19,36.98,3501.18,Month-to-month,DSL,No
+CUST502,39,71.98,1226.49,Two year,DSL,No
+CUST503,67,53.7,7131.77,Month-to-month,No,Yes
+CUST504,45,102.89,2832.43,One year,Fiber optic,Yes
+CUST505,13,63.09,1320.23,Month-to-month,No,No
+CUST506,58,44.87,301.04,One year,Fiber optic,No
+CUST507,20,81.71,5202.0,One year,DSL,Yes
+CUST508,61,90.68,5131.53,One year,No,No
+CUST509,39,36.7,2790.77,One year,DSL,No
+CUST510,1,36.76,666.52,One year,Fiber optic,Yes
+CUST511,3,23.67,3336.07,Month-to-month,Fiber optic,Yes
+CUST512,62,93.64,2558.62,One year,Fiber optic,No
+CUST513,63,86.38,5449.25,Month-to-month,DSL,Yes
+CUST514,25,67.46,4885.66,One year,Fiber optic,No
+CUST515,56,104.42,2980.29,Two year,DSL,Yes
+CUST516,33,100.57,1821.35,One year,No,No
+CUST517,38,78.54,7905.48,Two year,Fiber optic,No
+CUST518,6,106.83,3686.61,One year,Fiber optic,No
+CUST519,58,40.58,5537.37,One year,Fiber optic,No
+CUST520,44,31.19,1210.37,One year,No,No
+CUST521,45,46.97,3936.16,Two year,Fiber optic,No
+CUST522,32,25.71,317.54,Two year,DSL,No
+CUST523,45,73.12,4093.1,One year,DSL,Yes
+CUST524,61,113.66,7715.74,Month-to-month,Fiber optic,No
+CUST525,47,23.93,3135.23,One year,Fiber optic,Yes
+CUST526,21,32.21,408.07,Two year,No,No
+CUST527,36,65.22,344.55,One year,No,No
+CUST528,19,113.39,3165.1,Two year,No,No
+CUST529,20,51.62,1364.2,Two year,Fiber optic,Yes
+CUST530,57,70.72,284.48,Two year,No,No
+CUST531,18,24.16,6074.09,One year,No,No
+CUST532,47,34.83,3722.33,Two year,DSL,No
+CUST533,49,118.66,2385.03,Two year,No,No
+CUST534,14,116.51,7210.66,One year,DSL,Yes
+CUST535,15,20.49,1017.5,Two year,DSL,No
+CUST536,31,115.18,7651.76,One year,No,No
+CUST537,1,83.91,2580.34,Two year,DSL,No
+CUST538,54,106.79,7118.39,Month-to-month,Fiber optic,No
+CUST539,3,65.47,4863.25,Month-to-month,Fiber optic,Yes
+CUST540,16,71.56,6630.99,Two year,No,Yes
+CUST541,57,68.88,7873.7,Month-to-month,Fiber optic,No
+CUST542,12,86.69,2378.4,One year,DSL,Yes
+CUST543,16,33.97,7692.97,Month-to-month,Fiber optic,No
+CUST544,24,23.0,3176.91,Two year,No,No
+CUST545,28,50.79,3145.54,Two year,No,Yes
+CUST546,8,90.47,2789.06,One year,DSL,No
+CUST547,36,40.19,4377.12,Two year,No,Yes
+CUST548,8,87.34,1317.75,One year,Fiber optic,No
+CUST549,58,116.99,4474.32,Month-to-month,No,Yes
+CUST550,60,29.39,4379.47,Month-to-month,DSL,Yes
+CUST551,50,87.26,6119.02,One year,No,No
+CUST552,28,64.38,6685.83,One year,Fiber optic,No
+CUST553,41,106.81,3579.49,Two year,DSL,No
+CUST554,64,37.71,2488.43,Month-to-month,Fiber optic,No
+CUST555,27,89.26,2148.75,One year,DSL,No
+CUST556,63,103.81,1637.53,Month-to-month,No,No
+CUST557,17,114.46,555.42,One year,DSL,No
+CUST558,33,88.32,2805.34,Month-to-month,DSL,No
+CUST559,29,69.72,2234.96,Two year,No,No
+CUST560,13,81.78,7734.7,Month-to-month,Fiber optic,No
+CUST561,46,106.89,4505.9,Month-to-month,No,No
+CUST562,35,77.06,2843.49,Month-to-month,DSL,No
+CUST563,6,23.04,4685.69,Month-to-month,No,No
+CUST564,69,113.09,1199.65,Month-to-month,DSL,No
+CUST565,47,88.95,3607.95,Two year,No,No
+CUST566,25,87.65,5047.25,One year,No,Yes
+CUST567,66,41.57,3962.29,Month-to-month,Fiber optic,No
+CUST568,10,85.89,3274.05,Two year,DSL,Yes
+CUST569,56,59.39,7951.4,Month-to-month,Fiber optic,No
+CUST570,30,85.12,7054.49,Month-to-month,DSL,Yes
+CUST571,5,30.66,5024.91,One year,No,No
+CUST572,33,85.78,4598.08,Month-to-month,DSL,Yes
+CUST573,65,119.94,5003.22,Two year,Fiber optic,Yes
+CUST574,18,24.82,1690.37,Two year,Fiber optic,No
+CUST575,49,117.72,3221.59,One year,Fiber optic,No
+CUST576,11,60.69,411.73,Month-to-month,DSL,Yes
+CUST577,26,107.08,3856.81,Two year,Fiber optic,No
+CUST578,63,98.24,4389.89,Month-to-month,Fiber optic,No
+CUST579,59,76.7,1899.22,Month-to-month,Fiber optic,Yes
+CUST580,27,93.84,7715.83,Month-to-month,No,Yes
+CUST581,49,107.85,7284.69,One year,No,No
+CUST582,33,60.41,5804.93,Month-to-month,DSL,No
+CUST583,1,52.7,4313.75,Two year,DSL,Yes
+CUST584,21,86.76,6972.76,Month-to-month,Fiber optic,No
+CUST585,55,100.78,1132.15,Two year,No,No
+CUST586,6,96.23,6345.03,Month-to-month,Fiber optic,No
+CUST587,69,99.78,1086.08,Two year,Fiber optic,No
+CUST588,5,63.56,6374.26,Two year,No,No
+CUST589,3,101.78,2278.56,Month-to-month,No,No
+CUST590,53,32.02,7029.02,Month-to-month,No,No
+CUST591,23,74.45,7557.93,Two year,DSL,No
+CUST592,53,20.58,1275.49,One year,DSL,No
+CUST593,37,52.46,3755.14,Month-to-month,Fiber optic,No
+CUST594,17,56.65,7849.8,One year,DSL,Yes
+CUST595,1,59.62,3918.92,Month-to-month,No,No
+CUST596,51,89.55,6922.03,Month-to-month,No,No
+CUST597,45,58.86,4750.98,Month-to-month,DSL,No
+CUST598,4,64.87,3065.11,Month-to-month,Fiber optic,No
+CUST599,62,43.75,2357.69,One year,Fiber optic,No
+CUST600,65,57.33,1705.46,Month-to-month,DSL,Yes
+CUST601,32,42.73,6118.21,Two year,Fiber optic,No
+CUST602,34,27.32,3153.67,Two year,Fiber optic,No
+CUST603,39,80.34,4139.08,One year,Fiber optic,Yes
+CUST604,26,86.82,3989.37,Month-to-month,No,Yes
+CUST605,34,81.95,4660.5,Two year,No,No
+CUST606,54,66.35,6938.06,One year,DSL,Yes
+CUST607,3,57.98,7847.84,Month-to-month,No,Yes
+CUST608,50,106.33,3319.92,Two year,Fiber optic,No
+CUST609,12,71.91,6637.4,Two year,No,No
+CUST610,65,67.92,6139.77,One year,DSL,No
+CUST611,54,22.56,4630.88,Month-to-month,No,No
+CUST612,5,54.12,7652.77,Month-to-month,Fiber optic,Yes
+CUST613,57,58.02,1683.75,Two year,Fiber optic,No
+CUST614,17,59.88,963.19,Two year,DSL,No
+CUST615,47,78.02,6846.3,Two year,No,No
+CUST616,23,73.36,3569.28,Month-to-month,No,No
+CUST617,14,80.79,6791.05,One year,No,No
+CUST618,66,96.49,7155.41,One year,Fiber optic,No
+CUST619,51,101.3,593.41,Month-to-month,DSL,No
+CUST620,38,91.81,7079.37,One year,No,No
+CUST621,64,115.55,3641.72,Two year,Fiber optic,No
+CUST622,38,21.82,4132.42,One year,Fiber optic,No
+CUST623,50,39.58,5050.08,One year,Fiber optic,No
+CUST624,30,20.76,7418.42,One year,No,No
+CUST625,51,84.75,251.02,Two year,No,No
+CUST626,63,109.8,3867.06,Month-to-month,No,No
+CUST627,52,44.35,5533.0,Two year,No,No
+CUST628,38,112.7,5809.38,Month-to-month,No,No
+CUST629,30,26.03,5571.01,Month-to-month,No,No
+CUST630,51,113.44,1162.04,Month-to-month,No,No
+CUST631,5,55.16,2465.23,One year,No,No
+CUST632,29,30.14,2933.85,One year,No,No
+CUST633,4,68.59,6455.05,Month-to-month,Fiber optic,No
+CUST634,10,45.68,2302.2,Month-to-month,No,No
+CUST635,56,48.49,1764.57,One year,DSL,No
+CUST636,17,50.73,7663.84,Two year,Fiber optic,No
+CUST637,17,100.3,170.02,Month-to-month,No,Yes
+CUST638,69,73.92,7982.78,Two year,DSL,No
+CUST639,34,51.13,5446.89,One year,No,No
+CUST640,6,81.03,6644.91,Month-to-month,DSL,No
+CUST641,53,91.62,2427.49,Two year,DSL,No
+CUST642,66,47.26,213.09,Two year,DSL,No
+CUST643,43,61.35,5929.17,Two year,DSL,No
+CUST644,23,32.19,6689.74,One year,Fiber optic,No
+CUST645,55,38.11,5949.76,One year,Fiber optic,No
+CUST646,16,88.11,1228.52,Two year,DSL,No
+CUST647,8,38.14,6052.08,Two year,No,Yes
+CUST648,4,72.52,6174.49,One year,DSL,No
+CUST649,4,90.9,5302.47,Two year,Fiber optic,No
+CUST650,56,30.69,6152.32,Two year,No,No
+CUST651,25,76.73,6782.78,One year,Fiber optic,No
+CUST652,67,45.66,4947.47,Two year,Fiber optic,No
+CUST653,67,116.29,799.98,Two year,No,Yes
+CUST654,27,68.35,3952.26,Two year,DSL,No
+CUST655,32,100.6,713.43,One year,DSL,Yes
+CUST656,50,75.02,3319.59,Two year,DSL,No
+CUST657,61,24.34,3316.14,One year,DSL,No
+CUST658,51,83.32,621.48,One year,No,No
+CUST659,19,115.14,2855.68,Month-to-month,No,No
+CUST660,21,80.16,976.88,Month-to-month,No,Yes
+CUST661,5,101.92,6485.06,Two year,Fiber optic,Yes
+CUST662,42,108.42,7586.74,One year,No,No
+CUST663,61,42.81,671.3,Month-to-month,DSL,Yes
+CUST664,22,41.2,7645.41,Two year,Fiber optic,No
+CUST665,21,81.1,4228.36,Month-to-month,DSL,Yes
+CUST666,70,61.1,2466.57,Month-to-month,DSL,No
+CUST667,1,103.99,707.21,One year,No,No
+CUST668,5,110.0,4054.93,One year,No,Yes
+CUST669,12,55.34,6376.67,Month-to-month,DSL,No
+CUST670,46,43.69,5685.98,Month-to-month,DSL,No
+CUST671,34,98.05,496.79,One year,Fiber optic,Yes
+CUST672,49,47.48,675.92,Two year,No,No
+CUST673,45,102.26,3282.7,One year,Fiber optic,No
+CUST674,27,62.37,2432.79,Month-to-month,Fiber optic,No
+CUST675,26,86.75,1935.84,Two year,Fiber optic,Yes
+CUST676,47,29.55,2319.94,Month-to-month,DSL,No
+CUST677,56,82.39,6447.51,Two year,Fiber optic,Yes
+CUST678,63,65.18,7440.9,Month-to-month,Fiber optic,Yes
+CUST679,48,78.66,3300.31,Two year,DSL,No
+CUST680,61,36.8,7258.28,Two year,No,No
+CUST681,26,93.69,2639.82,Month-to-month,No,No
+CUST682,36,106.28,3863.85,Two year,Fiber optic,No
+CUST683,1,41.67,1885.63,One year,DSL,Yes
+CUST684,8,29.57,5159.76,Month-to-month,No,No
+CUST685,52,22.36,7833.95,One year,Fiber optic,Yes
+CUST686,47,84.2,4867.6,Month-to-month,Fiber optic,Yes
+CUST687,56,80.71,2926.73,Two year,DSL,No
+CUST688,14,74.67,5217.76,Two year,Fiber optic,No
+CUST689,28,43.19,1071.07,Two year,No,No
+CUST690,2,59.09,7120.41,Month-to-month,DSL,Yes
+CUST691,26,79.45,4074.36,One year,No,No
+CUST692,14,69.68,3649.86,One year,No,No
+CUST693,59,118.78,4728.33,Month-to-month,No,Yes
+CUST694,56,33.64,5035.79,Month-to-month,Fiber optic,No
+CUST695,7,89.51,667.03,One year,Fiber optic,Yes
+CUST696,3,60.43,5492.68,One year,No,No
+CUST697,23,62.82,2011.26,One year,No,No
+CUST698,18,91.76,5740.23,One year,DSL,Yes
+CUST699,38,89.24,6598.02,Month-to-month,DSL,No
+CUST700,15,119.13,6451.27,Month-to-month,Fiber optic,No
+CUST701,64,32.84,4464.76,Two year,Fiber optic,Yes
+CUST702,28,30.41,4209.34,One year,DSL,No
+CUST703,39,92.43,1228.72,Two year,No,No
+CUST704,57,77.84,6225.23,Month-to-month,Fiber optic,Yes
+CUST705,17,47.42,2244.13,Month-to-month,No,No
+CUST706,44,27.94,4023.89,Two year,DSL,No
+CUST707,25,28.57,2345.77,One year,Fiber optic,No
+CUST708,17,109.42,1157.24,One year,Fiber optic,No
+CUST709,13,39.19,5073.51,One year,DSL,No
+CUST710,25,52.34,529.22,One year,Fiber optic,No
+CUST711,68,42.67,6014.3,Two year,DSL,No
+CUST712,10,55.5,2608.94,Two year,Fiber optic,No
+CUST713,67,26.94,101.06,Month-to-month,DSL,No
+CUST714,18,71.91,4137.92,One year,Fiber optic,No
+CUST715,34,26.76,470.13,One year,No,Yes
+CUST716,8,100.04,2281.74,One year,No,No
+CUST717,40,43.37,5685.11,Two year,No,No
+CUST718,42,74.0,595.25,One year,Fiber optic,Yes
+CUST719,41,108.01,6730.77,Two year,Fiber optic,Yes
+CUST720,6,85.09,130.18,One year,No,No
+CUST721,52,73.3,2049.91,One year,No,No
+CUST722,26,52.43,5953.14,Month-to-month,DSL,No
+CUST723,64,53.3,2598.53,One year,DSL,No
+CUST724,59,86.95,904.95,One year,DSL,No
+CUST725,56,119.41,2945.85,Month-to-month,No,No
+CUST726,59,86.18,2236.11,Two year,No,Yes
+CUST727,70,75.78,6757.42,Two year,No,Yes
+CUST728,33,93.07,2575.45,One year,DSL,No
+CUST729,53,66.52,6332.57,Two year,Fiber optic,No
+CUST730,22,26.01,7145.79,One year,No,Yes
+CUST731,21,76.23,3527.16,Month-to-month,Fiber optic,No
+CUST732,70,115.76,7288.55,Month-to-month,Fiber optic,Yes
+CUST733,70,37.53,3080.81,One year,Fiber optic,No
+CUST734,4,89.0,7716.22,Month-to-month,DSL,No
+CUST735,62,40.09,805.39,Month-to-month,Fiber optic,No
+CUST736,62,73.58,5527.45,One year,No,No
+CUST737,24,29.67,4001.13,One year,DSL,Yes
+CUST738,55,65.04,3162.43,Month-to-month,No,No
+CUST739,9,95.62,5098.42,Two year,No,No
+CUST740,3,54.76,5660.47,Two year,DSL,No
+CUST741,31,86.49,134.47,One year,No,No
+CUST742,40,99.54,1418.93,One year,No,No
+CUST743,36,112.72,5733.06,Two year,DSL,No
+CUST744,24,43.46,5364.44,Month-to-month,No,No
+CUST745,6,59.93,7731.78,Two year,Fiber optic,Yes
+CUST746,66,35.24,6112.2,Two year,No,Yes
+CUST747,4,119.25,7611.1,Two year,Fiber optic,No
+CUST748,6,112.7,5650.07,Two year,No,No
+CUST749,51,74.0,2454.61,One year,DSL,No
+CUST750,62,104.2,932.38,One year,DSL,Yes
+CUST751,57,72.1,6276.41,Month-to-month,No,No
+CUST752,66,82.36,5188.78,Month-to-month,DSL,No
+CUST753,8,28.91,480.67,Month-to-month,No,No
+CUST754,26,95.53,2944.4,Month-to-month,DSL,No
+CUST755,51,32.77,7658.72,Two year,Fiber optic,No
+CUST756,45,102.61,4053.17,One year,No,No
+CUST757,44,98.2,3518.56,One year,Fiber optic,No
+CUST758,5,90.87,3715.83,Month-to-month,Fiber optic,No
+CUST759,70,23.62,1750.17,Month-to-month,No,No
+CUST760,26,50.31,3012.79,Two year,Fiber optic,No
+CUST761,68,46.31,3021.52,Two year,No,No
+CUST762,19,56.01,513.6,Month-to-month,Fiber optic,Yes
+CUST763,20,28.76,6163.78,One year,No,Yes
+CUST764,12,113.7,3390.39,One year,No,No
+CUST765,47,75.38,6595.22,One year,DSL,No
+CUST766,1,50.55,6817.75,Month-to-month,No,No
+CUST767,14,59.7,1774.75,One year,No,Yes
+CUST768,64,64.72,5293.09,Two year,Fiber optic,No
+CUST769,38,80.06,3831.03,Two year,No,No
+CUST770,37,71.57,7053.24,Month-to-month,DSL,Yes
+CUST771,11,111.94,1804.35,Two year,Fiber optic,No
+CUST772,3,69.7,5454.72,Month-to-month,Fiber optic,Yes
+CUST773,33,119.22,4901.24,One year,DSL,No
+CUST774,6,105.14,2432.88,One year,Fiber optic,No
+CUST775,50,40.85,1179.15,One year,Fiber optic,Yes
+CUST776,10,113.06,5247.95,Two year,Fiber optic,No
+CUST777,5,31.64,5934.92,Month-to-month,Fiber optic,No
+CUST778,23,101.74,2593.46,One year,DSL,No
+CUST779,10,58.06,5194.18,Month-to-month,DSL,Yes
+CUST780,44,107.8,3221.53,One year,Fiber optic,Yes
+CUST781,2,106.81,5734.33,Two year,Fiber optic,Yes
+CUST782,13,100.59,1673.8,Two year,DSL,No
+CUST783,40,99.0,7132.7,Month-to-month,DSL,No
+CUST784,2,50.47,2370.54,Two year,DSL,No
+CUST785,65,28.09,3005.51,Two year,Fiber optic,No
+CUST786,63,60.3,558.93,Month-to-month,Fiber optic,No
+CUST787,17,37.35,980.95,One year,No,No
+CUST788,9,89.5,4175.31,Two year,DSL,No
+CUST789,15,54.61,2213.98,Month-to-month,Fiber optic,Yes
+CUST790,24,117.56,6700.29,Two year,DSL,No
+CUST791,38,84.1,216.08,Two year,Fiber optic,Yes
+CUST792,35,102.25,3094.84,Two year,DSL,Yes
+CUST793,49,33.25,2765.03,Two year,Fiber optic,No
+CUST794,69,106.2,252.69,Month-to-month,No,No
+CUST795,62,112.28,1082.51,Month-to-month,No,Yes
+CUST796,60,68.71,3367.78,Month-to-month,DSL,No
+CUST797,50,80.63,3993.63,Two year,Fiber optic,No
+CUST798,9,96.48,3293.89,Two year,Fiber optic,No
+CUST799,34,37.48,4294.41,Two year,DSL,Yes
+CUST800,35,70.26,4801.54,Month-to-month,Fiber optic,Yes
+CUST801,1,59.87,178.4,Two year,DSL,No
+CUST802,40,34.64,3766.35,One year,Fiber optic,No
+CUST803,64,56.75,7711.64,Two year,DSL,No
+CUST804,22,26.82,4200.36,One year,Fiber optic,No
+CUST805,60,22.58,5452.58,Two year,DSL,Yes
+CUST806,64,33.52,2563.72,Month-to-month,Fiber optic,Yes
+CUST807,11,116.31,6214.53,Two year,No,No
+CUST808,14,74.95,6206.08,One year,Fiber optic,Yes
+CUST809,60,116.58,4218.24,One year,DSL,No
+CUST810,30,63.25,7810.51,Two year,No,No
+CUST811,35,51.18,1091.85,One year,Fiber optic,Yes
+CUST812,37,70.61,233.89,One year,No,Yes
+CUST813,5,63.95,6184.25,Month-to-month,Fiber optic,No
+CUST814,26,30.57,6476.53,Two year,No,Yes
+CUST815,62,84.08,1049.64,Two year,DSL,Yes
+CUST816,4,41.6,2198.1,Two year,Fiber optic,No
+CUST817,42,81.96,238.66,One year,Fiber optic,No
+CUST818,18,85.02,2417.14,Two year,DSL,Yes
+CUST819,40,35.2,6207.82,Two year,No,No
+CUST820,39,26.13,4191.89,Month-to-month,DSL,No
+CUST821,14,98.08,2849.96,Month-to-month,DSL,No
+CUST822,32,65.98,3036.74,Month-to-month,No,No
+CUST823,51,25.82,110.69,One year,DSL,No
+CUST824,38,119.49,2468.42,Two year,Fiber optic,No
+CUST825,23,25.78,5207.02,Month-to-month,Fiber optic,Yes
+CUST826,63,89.5,7796.14,Month-to-month,Fiber optic,Yes
+CUST827,15,118.37,6791.78,Month-to-month,DSL,No
+CUST828,25,43.92,286.4,Two year,Fiber optic,No
+CUST829,17,34.22,7198.63,Two year,Fiber optic,Yes
+CUST830,66,32.14,6287.27,Two year,Fiber optic,No
+CUST831,53,50.33,6264.97,One year,Fiber optic,No
+CUST832,51,30.1,3718.17,One year,Fiber optic,No
+CUST833,39,89.22,3244.24,Month-to-month,Fiber optic,No
+CUST834,51,26.23,2493.03,Two year,DSL,No
+CUST835,70,70.94,618.99,Month-to-month,Fiber optic,Yes
+CUST836,6,119.67,1903.06,Two year,Fiber optic,Yes
+CUST837,67,101.4,2048.17,Two year,No,No
+CUST838,7,81.52,3924.21,Two year,DSL,Yes
+CUST839,51,50.63,6004.81,One year,DSL,No
+CUST840,42,82.39,3843.1,One year,DSL,No
+CUST841,64,72.7,556.97,Two year,DSL,No
+CUST842,15,62.61,7666.54,Month-to-month,Fiber optic,Yes
+CUST843,29,33.07,7547.52,Two year,Fiber optic,Yes
+CUST844,33,108.66,6303.0,Two year,No,No
+CUST845,27,64.98,7931.49,Month-to-month,No,No
+CUST846,36,39.46,4401.41,Two year,DSL,No
+CUST847,29,56.78,7705.87,Month-to-month,No,No
+CUST848,38,61.41,697.28,One year,No,No
+CUST849,57,102.75,2988.88,One year,DSL,No
+CUST850,27,93.36,1880.51,Month-to-month,DSL,Yes
+CUST851,55,96.93,1647.08,One year,No,Yes
+CUST852,33,21.1,1212.34,One year,Fiber optic,No
+CUST853,68,61.62,5017.07,Month-to-month,No,No
+CUST854,66,68.13,6272.44,One year,No,No
+CUST855,10,21.92,4668.56,Two year,Fiber optic,No
+CUST856,5,45.98,1261.01,Two year,Fiber optic,No
+CUST857,38,96.03,6507.88,Month-to-month,DSL,No
+CUST858,13,33.71,5124.04,One year,DSL,No
+CUST859,31,73.53,3166.51,Two year,No,No
+CUST860,47,41.52,5425.63,Two year,Fiber optic,No
+CUST861,52,21.21,2153.25,One year,DSL,No
+CUST862,56,44.12,2827.02,One year,No,No
+CUST863,15,117.59,7348.14,Two year,Fiber optic,Yes
+CUST864,29,100.15,2394.99,Two year,No,Yes
+CUST865,8,115.96,3812.91,Month-to-month,DSL,No
+CUST866,5,68.79,7132.11,Month-to-month,DSL,No
+CUST867,29,30.97,5691.0,Two year,Fiber optic,No
+CUST868,47,74.8,591.41,Month-to-month,No,No
+CUST869,68,65.44,1263.69,Two year,Fiber optic,No
+CUST870,45,104.44,161.95,Two year,DSL,No
+CUST871,2,29.81,5084.28,Month-to-month,DSL,No
+CUST872,27,68.82,3636.62,Month-to-month,No,No
+CUST873,36,35.0,1160.77,One year,No,Yes
+CUST874,36,52.47,7667.68,One year,No,No
+CUST875,26,93.74,4284.31,One year,Fiber optic,No
+CUST876,43,67.6,2010.96,Two year,No,No
+CUST877,27,57.59,4054.77,Month-to-month,No,No
+CUST878,69,59.45,5469.0,Two year,DSL,No
+CUST879,20,65.94,702.29,Month-to-month,DSL,Yes
+CUST880,11,98.5,2270.16,Two year,No,No
+CUST881,38,109.21,6475.03,One year,No,No
+CUST882,6,115.53,3731.35,One year,DSL,No
+CUST883,23,98.69,4417.96,One year,No,Yes
+CUST884,47,51.54,3519.25,Two year,Fiber optic,Yes
+CUST885,46,88.81,446.81,Month-to-month,Fiber optic,Yes
+CUST886,12,63.76,1409.42,Month-to-month,Fiber optic,Yes
+CUST887,13,45.47,3619.78,One year,No,Yes
+CUST888,62,104.09,1752.57,One year,DSL,No
+CUST889,60,23.84,494.83,One year,No,Yes
+CUST890,43,110.18,6764.83,One year,No,Yes
+CUST891,68,66.15,7851.42,Month-to-month,DSL,No
+CUST892,5,83.72,6365.83,Two year,DSL,Yes
+CUST893,37,85.94,6844.9,Two year,DSL,Yes
+CUST894,31,109.51,2011.62,Two year,Fiber optic,No
+CUST895,9,83.67,7688.95,Two year,No,Yes
+CUST896,51,81.39,1655.71,One year,DSL,No
+CUST897,29,26.67,7616.3,One year,No,Yes
+CUST898,40,71.84,7959.07,One year,Fiber optic,No
+CUST899,41,35.02,5722.61,Two year,Fiber optic,No
+CUST900,11,93.74,7851.04,One year,DSL,No
+CUST901,23,71.22,4599.36,One year,DSL,No
+CUST902,1,88.02,2150.38,Month-to-month,No,No
+CUST903,46,24.17,3552.27,Month-to-month,DSL,No
+CUST904,21,28.48,4789.13,One year,No,Yes
+CUST905,36,91.63,677.34,Month-to-month,DSL,No
+CUST906,54,27.21,5016.51,Month-to-month,No,No
+CUST907,57,27.13,7851.3,One year,No,No
+CUST908,1,21.21,1601.85,One year,No,Yes
+CUST909,63,115.65,6361.5,One year,No,No
+CUST910,54,93.75,7272.4,One year,Fiber optic,No
+CUST911,55,55.33,7555.24,Two year,No,Yes
+CUST912,40,49.65,7685.07,Two year,DSL,No
+CUST913,15,54.97,4219.53,One year,Fiber optic,Yes
+CUST914,21,97.47,7820.73,Month-to-month,Fiber optic,No
+CUST915,47,86.14,6082.75,One year,No,Yes
+CUST916,53,38.52,1377.2,One year,Fiber optic,No
+CUST917,9,37.41,3867.51,Month-to-month,No,No
+CUST918,52,29.84,5774.82,Two year,DSL,No
+CUST919,57,86.03,2053.99,One year,No,No
+CUST920,26,96.44,5160.86,One year,Fiber optic,No
+CUST921,41,46.5,5366.14,Two year,DSL,Yes
+CUST922,35,22.09,1385.33,Two year,No,No
+CUST923,63,28.22,4564.17,Month-to-month,DSL,Yes
+CUST924,25,116.79,6195.85,Two year,DSL,No
+CUST925,38,49.54,4041.28,Two year,Fiber optic,Yes
+CUST926,2,96.92,195.61,Two year,DSL,No
+CUST927,7,82.47,171.4,Month-to-month,Fiber optic,No
+CUST928,34,58.19,2920.53,Two year,DSL,No
+CUST929,17,40.57,7416.93,Two year,No,No
+CUST930,43,32.14,1906.55,Month-to-month,DSL,Yes
+CUST931,59,81.5,5111.47,Two year,No,No
+CUST932,51,97.46,1854.4,Two year,No,No
+CUST933,54,84.39,2641.19,Month-to-month,DSL,Yes
+CUST934,24,73.03,6799.53,One year,No,No
+CUST935,25,24.2,5858.01,Month-to-month,DSL,No
+CUST936,71,116.85,853.65,Two year,DSL,No
+CUST937,52,99.87,3486.75,Two year,No,No
+CUST938,70,49.28,330.44,Two year,No,No
+CUST939,33,118.0,3899.03,Month-to-month,Fiber optic,No
+CUST940,49,80.19,5333.23,Two year,No,Yes
+CUST941,29,78.24,1036.17,Two year,Fiber optic,No
+CUST942,63,94.81,2382.19,Month-to-month,No,No
+CUST943,22,101.18,3242.91,One year,DSL,Yes
+CUST944,26,85.65,7364.3,One year,No,No
+CUST945,28,32.81,7946.71,Two year,DSL,No
+CUST946,49,53.83,454.8,Month-to-month,DSL,No
+CUST947,71,112.81,6111.96,Two year,DSL,No
+CUST948,49,42.46,3036.62,Month-to-month,Fiber optic,Yes
+CUST949,20,57.22,3200.42,Month-to-month,No,No
+CUST950,63,63.21,6058.69,One year,DSL,Yes
+CUST951,61,63.94,7355.57,One year,DSL,No
+CUST952,49,81.29,7612.34,Month-to-month,Fiber optic,No
+CUST953,71,114.31,4659.27,Two year,No,No
+CUST954,1,44.07,2921.26,One year,No,Yes
+CUST955,13,32.15,6321.64,Two year,Fiber optic,No
+CUST956,51,39.75,2082.91,One year,Fiber optic,No
+CUST957,56,108.69,4556.18,One year,No,Yes
+CUST958,62,84.58,2932.77,Two year,Fiber optic,No
+CUST959,32,48.59,5287.39,One year,No,No
+CUST960,30,101.59,1999.15,One year,No,No
+CUST961,29,106.14,1613.58,Two year,DSL,Yes
+CUST962,49,104.65,7354.09,One year,DSL,Yes
+CUST963,45,111.89,904.25,One year,No,No
+CUST964,30,45.22,4097.07,One year,No,No
+CUST965,16,95.5,1844.74,Two year,No,Yes
+CUST966,40,66.05,407.55,Month-to-month,No,Yes
+CUST967,19,104.2,384.55,Two year,No,No
+CUST968,18,92.85,1484.25,Month-to-month,No,No
+CUST969,1,97.64,6947.49,One year,Fiber optic,Yes
+CUST970,47,85.62,2331.58,Month-to-month,No,No
+CUST971,66,37.74,7608.63,Two year,Fiber optic,No
+CUST972,38,74.5,4694.82,Two year,Fiber optic,Yes
+CUST973,51,118.47,3549.25,One year,No,No
+CUST974,63,113.74,4682.7,Month-to-month,No,No
+CUST975,4,24.32,4181.92,One year,Fiber optic,No
+CUST976,1,36.48,6094.33,One year,Fiber optic,No
+CUST977,8,33.17,2331.72,Two year,No,No
+CUST978,29,92.6,2889.1,Month-to-month,No,No
+CUST979,55,101.78,7163.34,Month-to-month,Fiber optic,Yes
+CUST980,3,41.35,7577.01,Month-to-month,Fiber optic,No
+CUST981,32,70.59,7151.21,Month-to-month,Fiber optic,No
+CUST982,10,104.07,3413.64,One year,DSL,Yes
+CUST983,34,93.28,6264.89,One year,Fiber optic,Yes
+CUST984,55,74.22,3863.05,Two year,DSL,Yes
+CUST985,32,79.03,4030.56,One year,No,No
+CUST986,50,70.84,1716.97,One year,No,Yes
+CUST987,7,49.75,4769.93,Two year,Fiber optic,Yes
+CUST988,8,76.5,1570.47,Two year,No,No
+CUST989,65,88.89,2719.36,Two year,No,No
+CUST990,57,107.33,6854.74,One year,No,Yes
+CUST991,67,83.63,1735.9,One year,No,No
+CUST992,59,96.11,662.15,Two year,DSL,No
+CUST993,54,36.01,645.16,Two year,DSL,No
+CUST994,67,66.16,7532.2,Two year,Fiber optic,No
+CUST995,51,20.93,4104.67,One year,Fiber optic,Yes
+CUST996,8,44.67,3334.36,One year,Fiber optic,No
+CUST997,34,92.65,6505.94,Month-to-month,No,No
+CUST998,35,119.18,6703.02,One year,No,Yes
+CUST999,32,29.92,2724.31,One year,DSL,Yes
